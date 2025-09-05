@@ -82,12 +82,12 @@ export default async function PostPage(props: Props) {
                 )}
               </div>
             </div>
-            <article className="gap-6 grid max-w-4xl">
+            <article className="gap-6 grid max-w-6xl">
               <div className="">
                 {post?.coverImage && <CoverImage image={post.coverImage} priority />}
               </div>
               {post.content?.length && (
-                <PortableText className="max-w-2xl" value={post.content as PortableTextBlock[]} />
+                <PortableText className="max-w-4xl" value={post.content as PortableTextBlock[]} />
               )}
             </article>
           </div>
