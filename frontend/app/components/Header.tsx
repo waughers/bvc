@@ -27,7 +27,7 @@ export default async function Header() {
                   About
                 </Link>
                 <Link href="/contact" className="hover:underline">
-                  Contact Us
+                  Contact Us or me
                 </Link>
               </li>
 
